@@ -154,7 +154,8 @@ These tabs show the account picked in the **Account** dropdown at the top.
   card's opponent; **Play all** fights until your stamina runs out; **Battles to fight** fights that
   many, using an arena refill (smallest first: +5, then +10, then +20) whenever stamina runs out.
   Tick **Keep fighting the same opponent** to fight the first weakest opponent in every battle
-  instead of switching after each one: handy for farming an easy win.
+  instead of switching after each one: handy for farming an easy win. After 2 losses in a row it
+  moves on to the weakest opponent at that moment.
   **Arena refills** uses refills by hand. Each result line says who you fought, won or lost, rating,
   points, rewards and stamina left. **Stop** ends any of these early.
 - **Every button** shows what it's doing in the line at the bottom of the window, then how it ended
