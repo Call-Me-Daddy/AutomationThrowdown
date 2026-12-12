@@ -15,7 +15,7 @@ Newest first. The version you have is shown in the app's title bar.
 - **Quest milestones** are claimed automatically.
 - **Arena tab:** a **Deck** dropdown makes the deck you pick your active deck (Automate runs still
   use their own decks and switch back afterwards). Fight one battle, play all, or fight a set number of battles using refills
-  (smallest first). Each battle gets one clear line: won or lost, rating, points, rewards and
+  (smallest first), optionally against the same opponent every time. Each battle gets one clear line: won or lost, rating, points, rewards and
   stamina left.
 - **Shop & Resources:** buy any pack or challenge reward by hand, open packs, pull stones, and craft
   or upgrade Mythic cards. Box titles show the gems and challenge coins you have.
