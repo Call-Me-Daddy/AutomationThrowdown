@@ -2,6 +2,17 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.1 (2026-12-12)
+
+**Arena**
+- **Deck** dropdown: the deck you pick becomes your active deck for arena battles. Automate runs
+  still use their own decks and switch back afterwards.
+- **Keep fighting the same opponent:** fight the first weakest opponent in every battle instead of
+  switching after each one. After 2 losses in a row it moves on to the weakest opponent at that
+  moment.
+- New layout: Battle, Opponents and Results side by side, with a smaller refill picker and one main
+  **Fight** button.
+
 ## 1.1.0 (2026-12-12)
 
 **New**
@@ -13,9 +24,8 @@ Newest first. The version you have is shown in the app's title bar.
 - **Ad boost:** watches all 3 boost ads (about 30 seconds apart) for the full battle bonus, and
   can re-watch when the bonus runs out.
 - **Quest milestones** are claimed automatically.
-- **Arena tab:** a **Deck** dropdown makes the deck you pick your active deck (Automate runs still
-  use their own decks and switch back afterwards). Fight one battle, play all, or fight a set number of battles using refills
-  (smallest first), optionally against the same opponent every time. Each battle gets one clear line: won or lost, rating, points, rewards and
+- **Arena tab:** fight one battle, play all, or fight a set number of battles using refills
+  (smallest first). Each battle gets one clear line: won or lost, rating, points, rewards and
   stamina left.
 - **Shop & Resources:** buy any pack or challenge reward by hand, open packs, pull stones, and craft
   or upgrade Mythic cards. Box titles show the gems and challenge coins you have.
