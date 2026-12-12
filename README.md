@@ -34,6 +34,30 @@ Keep the whole folder together. The `.exe` won't run on its own.
 The **[Instructions website](https://call-me-daddy.github.io/AutomationThrowdown/)** explains everything else, with pictures: several accounts, gems, daily runs
 while the app is closed, and cloud runs while your PC is off.
 
+## Phone app (Android)
+
+The phone app does the same daily tasks, with one difference: **phones can't run on a timer, so
+every account's daily run happens in the cloud.** Your game key is stored encrypted on the app's
+server. Your Kongregate password never leaves your phone. You can still tap **Run now** to run
+straight away on the phone, as long as you keep the app open.
+
+Decks, missions and the gold to keep are set in the Windows app. The phone app turns tasks on or
+off and sets the daily time.
+
+### Android
+
+1. On your phone, open the **[latest release](../../releases/latest)** and tap
+   **`AutomationThrowdown-<version>.apk`** (about 43 MB).
+2. Open the downloaded file. Android asks whether to allow installs from your browser: tap
+   **Settings**, turn on **Allow from this source**, then go back and tap **Install**.
+3. Open **Automation Throwdown** and sign in on the **Accounts** screen.
+
+To update, install the new `.apk` the same way. Your accounts are kept.
+
+### iPhone
+
+An iPhone version is planned. Until then, iPhone players can use the Windows app with cloud runs.
+
 ## Updating
 
 1. Download the new zip from the **[latest release](../../releases/latest)**.

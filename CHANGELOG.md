@@ -2,6 +2,25 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.5 (2026-12-12)
+
+**New: Recycle cards** (Automate tab, off until you tick it)
+- Recycles cards for Giggitywatts. Tick the rarities (**Common**, **Rare**, **Epic**) and the card
+  types (**Characters**, **Items**, **Power cards**) it may take. Every card that matches goes, at
+  any level.
+- **Legendary and Mythic cards are never recycled.** Cards in any of your decks and foiled cards
+  are always kept too.
+- Recycled cards can be bought back in the game, like ones you recycle by hand.
+
+**New: Android phone app**
+- Download **`AutomationThrowdown-1.1.5.apk`** from this release (see the README for install
+  steps). Sign in, turn tasks on or off, pick the daily time and **Run now** from your phone.
+- Phones can't run on a timer, so every account added on the phone runs daily **in the cloud**.
+
+**Combo research**
+- Research started by **Run now** on the phone is picked up by the cloud when it finishes, so the
+  next one starts straight away.
+
 ## 1.1.4 (2026-12-12)
 
 **Combo research and mastery keep going all day**
