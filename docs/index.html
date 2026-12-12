@@ -80,6 +80,7 @@
     <li><a href="#battles">Battles &amp; decks</a></li>
     <li><a href="#daily">Running every day</a></li>
     <li><a href="#cloud">Cloud runs</a></li>
+    <li><a href="#phone">Phone app</a></li>
     <li><a href="#gems">Gems</a></li>
     <li><a href="#tabs">Other tabs</a></li>
     <li><a href="#problems">Problems &amp; fixes</a></li>
@@ -177,6 +178,17 @@
     <li>These short runs happen while the app is open, with <i>Also when the app is closed</i> (checked every hour),
     and in the cloud for cloud accounts.</li>
   </ul>
+  <h3>Recycle cards</h3>
+  <p><b>Recycle cards</b> is off until you tick it. It recycles cards for Giggitywatts:</p>
+  <ul>
+    <li>Tick the rarities it may take (<b>Common</b>, <b>Rare</b>, <b>Epic</b>) and the card types
+    (<b>Characters</b>, <b>Items</b>, <b>Power cards</b>). Every card that matches goes, at any level. A new account
+    has Common and all three types ticked.</li>
+    <li><b>Legendary and Mythic cards are never recycled</b>: there is no box for them, and the task refuses them
+    whatever the settings say. Cards in any of your decks and foiled cards are always kept too.</li>
+    <li>It runs last in each run, after battles, so the decks it protects are the ones you just played with.</li>
+    <li>Recycled cards show up on the game's buyback list, so you can buy one back in the game.</li>
+  </ul>
   <h3>Running</h3>
   <p><b>Run now (all ticked accounts)</b> runs every ticked account, one after another. <b>■ Stop</b> ends it before
   its next request to the game. <b>Open log file</b> opens the full log with times, kept between sessions.</p>
@@ -233,8 +245,30 @@
   <p>The account then runs on our server every day with its Automate settings, even when your PC is off. This PC stops
   running it, so it never runs twice. If it has no daily time yet it gets 1 PM Eastern, and your cloud accounts are
   spaced at least 5 minutes apart so they don't all start at once — the message after <b>OK</b> says its time.</p>
-  <p><b>Changing its settings:</b> change them in the app as usual; they're sent to the server automatically. If the
-  server can't be reached, they're sent the next time you open the app.</p>
+  <h3 id="changes">How changes reach the cloud</h3>
+  <p class="note">You don't need to save, send or click <b>Run now</b>. Every change you make to a cloud account is
+  sent to the server by itself, a few seconds after you make it.</p>
+  <ul>
+    <li><b>What's sent:</b> everything on the Automate tab (or the phone's Automate screen): each tick box and switch,
+    decks, the mission, Nixons to keep, the daily time, and the Recycle cards options.</li>
+    <li><b>If the server can't be reached</b> (no internet, server busy), the change is kept in the app and sent again
+    the next time you open the app or go to the <b>Accounts</b> tab. On the phone it's also sent again when you tap
+    <b>Refresh</b>.</li>
+    <li><b>When it takes effect:</b> the server uses your new settings from its <b>next run</b> of that account:
+      <ul>
+        <li>the <b>daily run</b>, at the account's daily time, does every ticked task with the new settings;</li>
+        <li>the <b>short runs between daily runs</b> only collect finished combo research and mastery and start the
+        next ones. They don't do anything else, such as battles or recycling.</li>
+      </ul>
+    </li>
+    <li><b>Run now is something else:</b> it runs the tasks straight away instead of waiting. The Windows app's Run
+    now skips cloud accounts (they run on the server); the phone's <b>Run now on this phone</b> runs them on the
+    phone, with your current settings, while the app stays open.</li>
+  </ul>
+  <p><b>Example:</b> you tick <b>Rare</b> next to Common under Recycle cards and turn on <b>Recycle cards</b> itself.
+  The server has that a few seconds later, and the account's next daily run recycles its Common and Rare cards. To
+  recycle them now instead, use <b>Run now on this phone</b>. Ticking only the rarities isn't enough: the
+  <b>Recycle cards</b> box itself must be ticked too.</p>
   <h3>What the server keeps</h3>
   <ul>
     <li>your Kongregate ID and name;</li>
@@ -246,6 +280,26 @@
   <h3>Stopping</h3>
   <p><b>Run location…</b> ▸ <b>On this PC only</b> also deletes that account's data from the server. <b>Delete my data
   from the server</b> does the same after you sign in to Kongregate as that account to prove it's yours.</p>
+</section>
+
+<section id="phone">
+  <h2>Phone app (Android)</h2>
+  <p>The Android app does the same daily tasks from your phone. Install steps are in the
+  <a href="https://github.com/Call-Me-Daddy/AutomationThrowdown#phone-app-android">README</a>.</p>
+  <ul>
+    <li><b>Daily runs are always in the cloud.</b> Phones can't run on a timer, so every account you add on the phone
+    becomes a <a href="#cloud">cloud account</a> straight away, at a daily time spaced from your other cloud
+    accounts.</li>
+    <li><b>Accounts:</b> sign in with your Kongregate username and password (<b>Show password</b> lets you check what
+    you typed), or add by game key. <b>Remove</b> also deletes the account's data from the server.</li>
+    <li><b>Automate:</b> pick the account, set the cloud's daily time and switch tasks on or off. Changes reach the
+    cloud by themselves: see <a href="#changes">How changes reach the cloud</a>. Decks, missions and Nixons to keep
+    are set in the Windows app.</li>
+    <li><b>Log:</b> <b>Run now on this phone</b> runs every account straight away, on the phone. Keep the app open
+    until it says <i>done</i>. If it starts a combo research, the cloud is told when it ends and carries on from
+    there.</li>
+  </ul>
+  <p>An iPhone version is planned.</p>
 </section>
 
 <section id="gems">
