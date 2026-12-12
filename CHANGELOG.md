@@ -2,6 +2,24 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.3 (2026-12-12)
+
+**New**
+- **Instructions tab:** the app now opens on a short "get started in 4 steps" page, with a button
+  to the new **[Instructions website](https://call-me-daddy.github.io/AutomationThrowdown/)**
+  (every screen explained, with pictures).
+- **Reset this account to defaults…** on the Automate tab puts the picked account's Automate
+  settings back to how a new account starts. Where it runs (this PC or the cloud) is kept.
+
+**Automate**
+- **Swole** has its own box, with its own tick and a deck per event. If you had Melee ticked,
+  Swole starts ticked too.
+- **Melee & Clash:** the Melee box now also plays Clash events.
+- **Run daily at** starts at the game's daily reset, 1 PM US Eastern (shown in your PC's time).
+- For a cloud account, **Also when the app is closed** is greyed out: the cloud always runs it.
+- Moving an account to the cloud gives it a daily time (1 PM Eastern if it had none), spaced at
+  least 5 minutes from your other cloud accounts so they don't all start at once.
+
 ## 1.1.1 (2026-12-12)
 
 **Arena**
