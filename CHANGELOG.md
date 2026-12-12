@@ -2,6 +2,22 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.4 (2026-12-12)
+
+**Combo research and mastery keep going all day**
+- **Research new combos:** when a research finishes, a short run collects it and starts the next
+  one, instead of waiting for the next daily run.
+- **Combo mastery research:** levels up one combo at a time and stays on it until its mastery
+  tokens (or Mastery Stones, never gems) run out, then moves to the combo with the most tokens.
+  When a level finishes, a short run starts the next.
+- These short runs happen while the app is open, with **Also when the app is closed** (checked
+  every hour), and in the cloud for cloud accounts.
+
+**Defaults**
+- **Claim all mail rewards** is now off until you tick it.
+- **Re-watch whenever it runs out** is now on for new accounts (and after **Reset this account to
+  defaults…**).
+
 ## 1.1.3 (2026-12-12)
 
 **New**
