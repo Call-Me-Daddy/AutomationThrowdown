@@ -1,7 +1,7 @@
 # User guide
 
 - [Accounts](#accounts)
-- [Actions: what the app does](#actions-what-the-app-does)
+- [Automate: what the app does](#automate-what-the-app-does)
 - [Gems](#gems)
 - [Running every day](#running-every-day)
 - [Cloud runs (PC off)](#cloud-runs-pc-off)
@@ -24,10 +24,16 @@ you for it.
 **More than one account?** Click **Add another account** for each one. Every account has its own
 settings.
 
+**Picking the account you work with:** every account loads by itself when the app opens (and as
+soon as you add one). The **Account** dropdown at the top picks the one every tab shows, the
+Automate settings included. An account still loading says *(loading…)*; one that failed says
+*(couldn't load)*. **⟳ Refresh** reloads the picked account from the game, for example after you
+played in the game itself.
+
 **Account list:**
 - **Tick box:** only ticked accounts are included in **Run now** and in daily runs.
 - **Rename…:** gives an account a nickname.
-- **Copy settings from…:** copies another account's Actions settings to this one.
+- **Copy settings from…:** copies another account's Automate settings to this one.
 - **Remove:** takes the account out of the app. Your game account is not affected.
 
 Each row shows the account's last result:
@@ -37,40 +43,56 @@ Each row shows the account's last result:
 - **stopped_gem_guard:** the run stopped to protect your gems (see [Gems](#gems)).
 - **outdated:** the game updated. Download the newest version of the app.
 
-## Actions: what the app does
+## Automate: what the app does
 
-1. Pick an account at the top of the **Actions** tab.
+1. Pick the account in the **Account** dropdown at the top, then open the **Automate** tab.
 2. Tick the tasks you want. Some tasks are off until you turn them on (they say *off by
    default*).
-3. Click **Run now (all ticked accounts)**. Progress shows in the log at the bottom.
+3. Click **Run now (all ticked accounts)**. Progress shows in the log down the right side.
+   **Stop** ends the run before its next request to the game. **Open log file** opens the full
+   log, with times, kept between sessions.
 
-| Group | Tasks |
+**Top row:**
+
+| Box | Tasks |
 |---|---|
-| Daily | Daily login bonus · Free Mom's pack · Advent calendar (today's free reward) |
-| Ads | Mystery box · Ad crates · Research ad speed-ups and collect |
-| Shop | Buy chosen shop items |
-| Rewards | Claim finished achievements · Collection milestones · Event milestones · Arena season reward |
-| Items | Use chosen items *(off by default)* · Buy chosen challenge rewards *(off by default)* |
-| Battles | Adventure · Arena · Challenges *(off by default)*, all auto-battled |
-| Mastery | Combo mastery research · Buy daily mastery packs with Mastery Stones *(off by default)* |
-| Mail | Claim all mail rewards |
+| Daily | Daily login bonus · Free Mom's pack · Advent calendar (today's free reward) · Research new combos · Combo mastery research |
+| Ads | Mystery box · Ad crates · Ad boost (all 3 ads, about 30 seconds apart; optionally re-watched whenever it runs out) · Research ad speed-ups and collect finished research |
+| Rewards & Mail | Claim finished achievements · Quest milestones · Collection milestones · Event milestones · Arena season reward · Claim all mail rewards |
 
-**Settings on the same tab:**
-- **Always keep at least this many Nixons:** the app never spends below this amount.
-- **Adventure mission:** which mission to auto-battle.
-- **Arena opponent refreshes:** how many times to look for a new arena opponent.
-- **Mastery packs per day:** how many packs to buy with Mastery Stones.
-- **Shop items to buy, Items to use and Challenge rewards to buy:** click **Load this account to
-  choose** first, then tick the items you want.
+Each account has its own ticks: pick the account at the top to see and change its settings.
+
+- **Research new combos:** researches character + item pairs you own but haven't discovered yet,
+  quickest first, in your free research slots. Common ones finish at once, so a run can do many.
+- **Combo mastery research:** starts every combo mastery you have enough combo tokens and Mastery
+  Stones for. It uses Mastery Stones, never gems.
+
+**Battle row, one box per kind of battle.** The game always battles with your active deck, so the
+run makes the chosen deck active for those battles and switches back afterwards. *Active deck*
+means no switch.
+- **Arena & Adventure:** Adventure and its mission, Arena, and one deck for both. Arena defense is
+  the deck you last won with, so this deck also becomes your arena defense. A run plays at most 10
+  arena battles; play the rest from the **Arena** tab.
+- **Challenges** *(off by default)*: plays every challenge except Melees at your current level until
+  its energy is gone, with a deck per challenge. Spend the coins challenges earn in **Challenge rewards** on the
+  **Shop & Resources** tab.
+- **Melee & Swole** *(off by default)*: the same for Melees (and Swole events), with a deck each.
+  Each Melee is its own event, so pick a deck for each new one.
+- **Rumble and Siege:** not automated yet. Their deck pickers start working once we have a
+  recording of these battles.
+
+**Bottom row:** **Always keep at least this many Nixons** (the app never spends below it) and the
+daily time.
+
+The lists fill in once the account has loaded.
 
 ## Gems
 
-Gems are the premium currency, and **the app never spends them unless you allow it.**
+Gems are the premium currency, and **runs never spend them.** If anything in a run tries to spend
+gems, the run stops at once and the account shows **stopped_gem_guard**.
 
-- Gem spending is off by default. If anything tries to spend gems, the run stops at once and the
-  account shows **stopped_gem_guard**.
-- To allow it, tick **Allow spending gems** and set **Max gems per run**. The run stops if it
-  would go over that number.
+To buy something with gems, use its **Buy** button on the **Shop & Resources** tab: the app tells
+you the most it will spend and asks first.
 
 ## Running every day
 
@@ -90,8 +112,8 @@ An account can run on Automation Throwdown's server instead, so it runs even whi
 **To turn it on:**
 1. On the **Accounts** tab, select the account and click **Run location…**.
 2. Choose **In the cloud**, read the note, tick **I understand and agree**, and click **OK**.
-3. Make sure the account has a time set under **Run daily at** on the Actions tab. The cloud uses
-   that time and that account's Actions settings.
+3. Make sure the account has a time set under **Run daily at** on the Automate tab. The cloud uses
+   that time and that account's Automate settings.
 
 The account's row then shows **☁** with its last cloud run, for example
 `☁ ran Dec 12 08:05 — ok`. This PC no longer runs that account, so it never runs twice.
@@ -99,7 +121,7 @@ The account's row then shows **☁** with its last cloud run, for example
 **What the server stores:**
 - your Kongregate ID and name;
 - your game key, encrypted;
-- that account's Actions settings;
+- that account's Automate settings;
 - the last run's log.
 
 Your **password is never sent**. Only the app's developer can access the server.
@@ -117,14 +139,25 @@ deleted, and the account goes back to running on this PC.
 
 ## Browsing tabs
 
-Click **Load selected account** at the top to fill these tabs.
+These tabs show the account picked in the **Account** dropdown at the top.
 
 - **Decks:** see each deck's combos in a grid, with real stats from your card levels, combo
   mastery and the current Battleground Effect. You can also make or edit decks, change the hero
   and set the active deck.
-- **Resources:** your items and currencies.
-- **Arena:** arena information.
-- **Mail:** your mail.
+- **Shop & Resources:** your items and currencies, and what each one buys. **Shop** lists every pack
+  with a **Buy** button, and **Challenge rewards** what your challenge coins buy. Runs buy nothing from either. Open card packs and pull stones several at a time
+  (stone pulls keep the card you own fewest of, or tick *Let me choose each card*). Craft or
+  upgrade Mythic cards from their fragments.
+- **Arena:** your arena opponents. Every battle is its own request against the weakest opponent on the
+  list at that moment, and the list changes after each battle. **Fight** plays one battle against that
+  card's opponent; **Play all** fights until your stamina runs out; **Battles to fight** fights that
+  many, using an arena refill (smallest first: +5, then +10, then +20) whenever stamina runs out.
+  **Arena refills** uses refills by hand. Each result line says who you fought, won or lost, rating,
+  points, rewards and stamina left. **Stop** ends any of these early.
+- **Every button** shows what it's doing in the line at the bottom of the window, then how it ended
+  (for example "✔ Bought 2 × Mastery Pack").
+- **Mail:** your mail. **Claim All Mail** and **Clean up mail** count up as they go: the game
+  takes a while for each message.
 - **Mastery:** mastery packs.
 - **Combos:** search every combo, filtered by character, item and trait. Card pictures download
   the first time you see them. Click a picture to enlarge it.

@@ -2,6 +2,36 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.0 (2026-12-12)
+
+**New**
+- **Account dropdown:** one dropdown at the top picks the account every tab shows. All accounts
+  load by themselves.
+- **Automate tab** (was Actions): boxes by battle type, with a deck for Arena & Adventure, a deck
+  per challenge, and Melee & Swole. **Stop** ends a run early, and the log runs down the right.
+- **Research new combos:** researches the character + item pairs you haven't discovered yet.
+- **Ad boost:** watches all 3 boost ads (about 30 seconds apart) for the full battle bonus, and
+  can re-watch when the bonus runs out.
+- **Quest milestones** are claimed automatically.
+- **Arena tab:** fight one battle, play all, or fight a set number of battles using refills
+  (smallest first). Each battle gets one clear line: won or lost, rating, points, rewards and
+  stamina left.
+- **Shop & Resources:** buy any pack or challenge reward by hand, open packs, pull stones, and craft
+  or upgrade Mythic cards. Box titles show the gems and challenge coins you have.
+- Rewards, mail and logs show item and card names instead of numbers.
+- The line at the bottom of the window shows what each button is doing and how it ended.
+
+**Fixed**
+- Finished achievements are claimed again; they were being skipped.
+- Combo mastery uses your Mastery Stones; before, the game refused it.
+- Only the first of the 3 ad-boost ads used to count.
+- Collecting research no longer touches research that is still running.
+
+**Changed**
+- Runs never spend gems, and they buy nothing from the shop. Gem buys happen only through the
+  **Buy** buttons on Shop & Resources, which ask first.
+- A run plays at most 10 arena battles. Play more from the Arena tab.
+
 ## 1.0.0 (2026-12-11)
 
 This is the first public release.

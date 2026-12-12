@@ -11,7 +11,7 @@ every card combo.
 
 1. Go to the **[latest release](../../releases/latest)**.
 2. Under **Assets**, click **`AutomationThrowdown-<version>.zip`** to download it. It's about
-   70 MB.
+   75 MB.
 3. Find the zip in your **Downloads** folder. Right-click it, choose **Extract All…**, then click
    **Extract**.
 4. Open the new **AutomationThrowdown** folder and double-click **`AutomationThrowdown.exe`**.
