@@ -148,7 +148,8 @@ These tabs show the account picked in the **Account** dropdown at the top.
   with a **Buy** button, and **Challenge rewards** what your challenge coins buy. Runs buy nothing from either. Open card packs and pull stones several at a time
   (stone pulls keep the card you own fewest of, or tick *Let me choose each card*). Craft or
   upgrade Mythic cards from their fragments.
-- **Arena:** your arena opponents. Every battle is its own request against the weakest opponent on the
+- **Arena:** your arena opponents. **Deck** picks the deck you fight with: it becomes your active
+  deck in the game. Automate runs still switch to the decks set there and back again. Every battle is its own request against the weakest opponent on the
   list at that moment, and the list changes after each battle. **Fight** plays one battle against that
   card's opponent; **Play all** fights until your stamina runs out; **Battles to fight** fights that
   many, using an arena refill (smallest first: +5, then +10, then +20) whenever stamina runs out.

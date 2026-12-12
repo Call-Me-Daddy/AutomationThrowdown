@@ -13,7 +13,8 @@ Newest first. The version you have is shown in the app's title bar.
 - **Ad boost:** watches all 3 boost ads (about 30 seconds apart) for the full battle bonus, and
   can re-watch when the bonus runs out.
 - **Quest milestones** are claimed automatically.
-- **Arena tab:** fight one battle, play all, or fight a set number of battles using refills
+- **Arena tab:** a **Deck** dropdown makes the deck you pick your active deck (Automate runs still
+  use their own decks and switch back afterwards). Fight one battle, play all, or fight a set number of battles using refills
   (smallest first). Each battle gets one clear line: won or lost, rating, points, rewards and
   stamina left.
 - **Shop & Resources:** buy any pack or challenge reward by hand, open packs, pull stones, and craft
