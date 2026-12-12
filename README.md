@@ -31,7 +31,7 @@ Keep the whole folder together. The `.exe` won't run on its own.
 2. Go to the **Actions** tab. Tick what the app should do, then click **Run now**.
 3. If you want it to happen every day, tick **Run daily at** and pick a time.
 
-The **[User guide](USER_GUIDE.md)** explains everything else: several accounts, gems, daily runs
+The **[Instructions website](https://call-me-daddy.github.io/AutomationThrowdown/)** explains everything else, with pictures: several accounts, gems, daily runs
 while the app is closed, and cloud runs while your PC is off.
 
 ## Updating

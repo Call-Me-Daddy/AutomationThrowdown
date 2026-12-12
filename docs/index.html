@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automation Throwdown — Instructions</title>
+<meta name="description" content="How to set up and use Automation Throwdown, the daily helper for Animation Throwdown.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #1d1229; --panel: #2a1a3d; --line: #4a3266; --text: #efe6fb; --muted: #b6a5cc;
+    --yellow: #ffe23a; --orange: #f39c34; --red: #e8452f;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 Nunito, "Segoe UI", sans-serif; }
+  a { color: var(--orange); }
+  header { background: linear-gradient(180deg, #3a2356, var(--bg)); padding: 40px 16px 28px; text-align: center; }
+  header h1 { margin: 0; font-size: clamp(28px, 6vw, 46px); font-weight: 900; letter-spacing: 1px; color: var(--yellow); }
+  header h1 span { color: var(--orange); }
+  header p { margin: 8px auto 20px; max-width: 640px; color: var(--muted); }
+  header p.warn { margin: 20px auto 0; max-width: 640px; color: #ffd1c9; font-size: 14px; }
+  .btn { display: inline-block; background: var(--orange); color: #2b1400; font-weight: 800; padding: 10px 22px;
+         border-radius: 10px; text-decoration: none; border: 2px solid #c9721a; }
+  .layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; max-width: 1180px;
+            margin: 0 auto; padding: 24px 16px 60px; }
+  nav { position: sticky; top: 16px; align-self: start; background: var(--panel); border: 1px solid var(--line);
+        border-radius: 12px; padding: 14px 16px; }
+  nav b { color: var(--yellow); }
+  nav ol { margin: 8px 0 0; padding-left: 20px; }
+  nav a { color: var(--text); text-decoration: none; }
+  nav a:hover { color: var(--orange); }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 8px 24px 20px;
+            margin-bottom: 22px; }
+  h2 { color: var(--yellow); font-weight: 900; margin: 18px 0 8px; }
+  h3 { color: var(--orange); margin: 18px 0 4px; }
+  figure { margin: 16px 0; }
+  figure img { max-width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); display: block; }
+  figcaption { color: var(--muted); font-size: 14px; margin-top: 6px; }
+  .steps { counter-reset: s; list-style: none; padding: 0; }
+  .steps li { counter-increment: s; position: relative; padding: 0 0 12px 46px; }
+  .steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 32px; height: 32px;
+                      border-radius: 50%; background: var(--orange); color: #2b1400; font-weight: 900;
+                      display: grid; place-items: center; }
+  .note { border-left: 4px solid var(--orange); background: #24163a; padding: 10px 14px; border-radius: 6px; }
+  .table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #3b2756; color: var(--yellow); }
+  code { background: #140b1e; padding: 1px 6px; border-radius: 5px; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  footer { text-align: center; color: var(--muted); padding: 0 16px 40px; font-size: 14px; }
+  @media (max-width: 820px) {
+    .layout { grid-template-columns: 1fr; }
+    nav { position: static; }
+    .pair { grid-template-columns: 1fr; }
+    section { padding: 6px 16px 16px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>AUTOMATION <span>THROWDOWN</span></h1>
+  <p>Plays your daily Animation Throwdown chores for you — bonuses, ads, rewards, mail, research and battles — on one
+  or more Kongregate accounts. It never spends gems on its own.</p>
+  <a class="btn" href="https://github.com/Call-Me-Daddy/AutomationThrowdown/releases/latest">Download the app</a>
+  <p class="warn">⚠️ <b>Use at your own risk.</b> Automating the game is against Kongregate's and Synapse's terms of
+  service. Accounts can be flagged or banned.</p>
+</header>
+
+<div class="layout">
+<nav>
+  <b>Instructions</b>
+  <ol>
+    <li><a href="#start">Get started</a></li>
+    <li><a href="#install">Install &amp; update</a></li>
+    <li><a href="#accounts">Accounts</a></li>
+    <li><a href="#automate">Automate</a></li>
+    <li><a href="#battles">Battles &amp; decks</a></li>
+    <li><a href="#daily">Running every day</a></li>
+    <li><a href="#cloud">Cloud runs</a></li>
+    <li><a href="#gems">Gems</a></li>
+    <li><a href="#tabs">Other tabs</a></li>
+    <li><a href="#problems">Problems &amp; fixes</a></li>
+    <li><a href="#privacy">Your data</a></li>
+  </ol>
+</nav>
+
+<main>
+<section id="start">
+  <h2>Get started in 4 steps</h2>
+  <ol class="steps">
+    <li><b>Add your account.</b> On the <b>Accounts</b> tab, click <b>Sign in with Kongregate</b> and enter your
+    Kongregate username (or email) and password. Use <b>Add another account</b> for each extra account.</li>
+    <li><b>Pick what to automate.</b> Choose the account in the <b>Account</b> dropdown at the top, open
+    <b>Automate</b> and tick the tasks you want.</li>
+    <li><b>Try it once.</b> Click <b>Run now (all ticked accounts)</b> and watch the log on the right.</li>
+    <li><b>Make it daily.</b> Tick <b>Run daily at</b> — it starts at the game's daily reset, 1 PM Eastern. Then
+    tick <b>Also when the app is closed</b>, or move the account to the <a href="#cloud">cloud</a> so it runs even
+    when your PC is off.</li>
+  </ol>
+  <figure><img src="img/instructions.png" alt="The Instructions tab the app opens on" loading="lazy">
+  <figcaption>The app opens on this short version. Its orange button brings you here.</figcaption></figure>
+</section>
+
+<section id="install">
+  <h2>Install &amp; update</h2>
+  <ol>
+    <li>Download the newest <code>AutomationThrowdown-&lt;version&gt;.zip</code> from
+    <a href="https://github.com/Call-Me-Daddy/AutomationThrowdown/releases/latest">Releases</a>.</li>
+    <li>Right-click it ▸ <b>Extract All…</b>, then open <code>AutomationThrowdown.exe</code> in the extracted folder.</li>
+    <li>If Windows says <i>"Windows protected your PC"</i>, click <b>More info</b> ▸ <b>Run anyway</b>.</li>
+  </ol>
+  <p><b>To update:</b> close the app, extract the new zip over the old folder (or anywhere else) and start it again.
+  Your accounts and settings are kept: they live in <code>%APPDATA%\AutomationThrowdown</code>, not in the app's
+  folder. The window title shows the version you're running.</p>
+</section>
+
+<section id="accounts">
+  <h2>Accounts</h2>
+  <figure><img src="img/accounts.png" alt="The Accounts tab with two accounts, one running in the cloud" loading="lazy">
+  <figcaption>Two accounts: “Main” runs on this PC, “Alt” in the cloud (☁ with its last cloud run).</figcaption></figure>
+  <ul>
+    <li><b>Use Facebook or Apple to log in to Kongregate?</b> Set a Kongregate password once: on the Kongregate login
+    page click <b>Forgot?</b> and follow the email, then sign in here with that password.</li>
+    <li><b>Play on Steam or Epic?</b> First link the game to a Kongregate account: kongregate.com ▸
+    <b>Account Settings</b> ▸ <b>Link with Steam</b>.</li>
+    <li><b>The Account dropdown</b> at the top picks the account every tab shows, its Automate settings included.
+    Every account loads by itself; one still loading says <i>(loading…)</i>, one that failed <i>(couldn't load)</i>.
+    <b>⟳ Refresh</b> reloads it from the game, for example after you played in the game itself.</li>
+  </ul>
+  <h3>The account list</h3>
+  <ul>
+    <li><b>Tick box</b> — only ticked accounts take part in <b>Run now</b> and daily runs.</li>
+    <li><b>Rename…</b> gives it a nickname. <b>Copy settings from…</b> copies another account's Automate settings.
+    <b>Remove</b> takes it out of the app; your game account is not affected.</li>
+    <li><b>Run location…</b> — this PC or the <a href="#cloud">cloud</a>.</li>
+  </ul>
+  <h3>What each row says</h3>
+  <div class="table"><table>
+    <tr><th>Status</th><th>Meaning</th></tr>
+    <tr><td><b>ok</b></td><td>The last run finished.</td></tr>
+    <tr><td><b>needs_sign_in</b></td><td>Kongregate wants you to sign in again. Click <b>Sign in with Kongregate</b>
+      and sign in as that account; its settings stay.</td></tr>
+    <tr><td><b>stopped_gem_guard</b></td><td>The run stopped to protect your gems (see <a href="#gems">Gems</a>).</td></tr>
+    <tr><td><b>outdated</b></td><td>The game updated. Download the newest app.</td></tr>
+  </table></div>
+</section>
+
+<section id="automate">
+  <h2>Automate</h2>
+  <figure><img src="img/automate.png" alt="The Automate tab" loading="lazy">
+  <figcaption>Everyday tasks on top, one box per kind of battle below, the schedule bottom left, the run log on the
+  right.</figcaption></figure>
+  <p>Each account has its own settings: pick it in the <b>Account</b> dropdown first. Tasks marked
+  <i>off until you tick it</i> (hover to see) are off for new accounts.</p>
+  <h3>Every run</h3>
+  <div class="table"><table>
+    <tr><th>Column</th><th>What it does</th></tr>
+    <tr><td>Daily</td><td>Login bonus · free Mom's pack · advent calendar's free reward · researches character + item
+      pairs you own but haven't discovered (quickest first) · starts every combo mastery you have tokens and Mastery
+      Stones for (never gems)</td></tr>
+    <tr><td>Ads</td><td>Mystery box · ad crates · ad boost (all 3 ads, about 30 seconds apart; tick <i>Re-watch
+      whenever it runs out</i> to renew it while the app or the Windows task runs on this PC) · research speed-up
+      ads, then collects finished research</td></tr>
+    <tr><td>Rewards &amp; Mail</td><td>Claims finished achievements, quest, collection and event milestones, the arena
+      season reward and all mail rewards</td></tr>
+  </table></div>
+  <h3>Running</h3>
+  <p><b>Run now (all ticked accounts)</b> runs every ticked account, one after another. <b>■ Stop</b> ends it before
+  its next request to the game. <b>Open log file</b> opens the full log with times, kept between sessions.</p>
+</section>
+
+<section id="battles">
+  <h2>Battles &amp; decks</h2>
+  <p class="note">The game always battles with your <b>active deck</b>. So for each battle the run makes the deck you
+  chose active, plays, then switches back. <i>Active deck</i> means no switch.</p>
+  <ul>
+    <li><b>Arena &amp; Adventure</b> — Adventure (pick the mission, or <i>Last mission I played</i>) and Arena, with
+    one deck for both. Arena defense is the deck you last won with, so this deck also becomes your defense. A run
+    plays up to 10 arena battles; play more from the <a href="#tabs">Arena tab</a>.</li>
+    <li><b>Challenges</b> — plays every regular challenge at your current level until its energy runs out, with a
+    deck per challenge. Spend the coins they earn under <b>Challenge rewards</b> on Shop &amp; Resources.</li>
+    <li><b>Melee &amp; Clash</b> — the same for Melee and Clash events.</li>
+    <li><b>Swole</b> — the same for Swole events.</li>
+    <li><b>Rumble &amp; Siege</b> — not automated yet.</li>
+  </ul>
+  <p>The event boxes list what's running now and what starts soon. Each new event is its own entry, so pick a deck
+  for it when it shows up. The lists fill in once the account has loaded.</p>
+</section>
+
+<section id="daily">
+  <h2>Running every day</h2>
+  <div class="pair">
+    <figure><img src="img/schedule.png" alt="Schedule box for an account on this PC" loading="lazy">
+    <figcaption>An account on this PC.</figcaption></figure>
+    <figure><img src="img/schedule_cloud.png" alt="Schedule box for a cloud account" loading="lazy">
+    <figcaption>A cloud account: <i>Also when the app is closed</i> is greyed out.</figcaption></figure>
+  </div>
+  <ul>
+    <li><b>Always keep at least … Nixons</b> — runs never spend below this.</li>
+    <li><b>Run daily at</b> — each ticked account runs once a day after this time. A new account starts at the game's
+    daily reset, 1 PM US Eastern (daylight saving included), shown in your PC's own time.</li>
+    <li><b>Also when the app is closed</b> — adds a Windows task that checks every hour, so daily runs happen with the
+    app closed. Your PC must be on and you signed in to Windows; if it was off at the time, the run happens within an
+    hour of turning it on. Untick to remove the task. For a <b>cloud</b> account the box is greyed out: the cloud
+    always runs it, PC on or off.</li>
+    <li><b>Reset this account to defaults…</b> — puts every Automate setting of the picked account back to how a new
+    account starts (ticks, decks, mission, Nixons to keep), and a daily time back to 1 PM Eastern. Where the account
+    runs is kept, and other accounts aren't touched.</li>
+  </ul>
+</section>
+
+<section id="cloud">
+  <h2>Cloud runs (PC off)</h2>
+  <figure><img src="img/run_location.png" alt="The Run location dialog" loading="lazy" style="max-width: 444px">
+  </figure>
+  <ol>
+    <li>On the <b>Accounts</b> tab, select the account and click <b>Run location…</b>.</li>
+    <li>Choose <b>In the cloud</b>, read the note, tick <b>I understand and agree</b> and click <b>OK</b>.</li>
+  </ol>
+  <p>The account then runs on our server every day with its Automate settings, even when your PC is off. This PC stops
+  running it, so it never runs twice. If it has no daily time yet it gets 1 PM Eastern, and your cloud accounts are
+  spaced at least 5 minutes apart so they don't all start at once — the message after <b>OK</b> says its time.</p>
+  <p><b>Changing its settings:</b> change them in the app as usual; they're sent to the server automatically. If the
+  server can't be reached, they're sent the next time you open the app.</p>
+  <h3>What the server keeps</h3>
+  <ul>
+    <li>your Kongregate ID and name;</li>
+    <li>your game key, encrypted;</li>
+    <li>that account's Automate settings;</li>
+    <li>the last run's log.</li>
+  </ul>
+  <p>Your <b>password is never sent</b>. Only the app's developer can access the server.</p>
+  <h3>Stopping</h3>
+  <p><b>Run location…</b> ▸ <b>On this PC only</b> also deletes that account's data from the server. <b>Delete my data
+  from the server</b> does the same after you sign in to Kongregate as that account to prove it's yours.</p>
+</section>
+
+<section id="gems">
+  <h2>Gems</h2>
+  <p>Runs <b>never spend gems</b>. If anything in a run tries to, the run stops at once and the account shows
+  <b>stopped_gem_guard</b>. To buy something with gems, use its <b>Buy</b> button on <b>Shop &amp; Resources</b>: the
+  app tells you the most it will spend and asks first.</p>
+</section>
+
+<section id="tabs">
+  <h2>Other tabs</h2>
+  <p>They all show the account picked at the top. Every button says what it's doing in the line at the bottom of the
+  window, then how it ended, and <b>Stop</b> ends any of them early.</p>
+  <ul>
+    <li><b>Decks</b> — each deck's combos in a grid with real stats from your card levels, combo mastery and the
+    current Battleground Effect. Make or edit decks, change the hero, set the active deck.</li>
+    <li><b>Shop &amp; Resources</b> — your items and currencies and what each buys. <b>Shop</b> lists every pack with a
+    <b>Buy</b> button; <b>Challenge rewards</b> what your challenge coins buy. Open packs and pull stones several at a
+    time (stone pulls keep the card you own fewest of, or tick <i>Let me choose each card</i>). Craft or upgrade Mythic
+    cards from fragments. Runs buy nothing here.</li>
+    <li><b>Arena</b> — your opponents and the deck you fight with. <b>Fight</b> plays one battle, <b>Play all</b>
+    fights until stamina runs out, <b>Battles to fight</b> fights that many using refills (+5, then +10, then +20).
+    <i>Keep fighting the same opponent</i> farms an easy win and moves on to the weakest after 2 losses in a row.</li>
+    <li><b>Mail</b> — claim all and clean up; they count up as they go, since the game takes a while per message.</li>
+    <li><b>Mastery</b> — mastery packs.</li>
+    <li><b>Combos</b> — search every combo by character, item and trait. Click a picture to enlarge it.</li>
+  </ul>
+</section>
+
+<section id="problems">
+  <h2>Problems &amp; fixes</h2>
+  <div class="table"><table>
+    <tr><th>What you see</th><th>What to do</th></tr>
+    <tr><td>"Windows protected your PC"</td><td>Click <b>More info</b>, then <b>Run anyway</b>.</td></tr>
+    <tr><td>Wrong username or password</td><td>Check them on kongregate.com. Facebook and Apple users need a Kongregate
+      password (see <a href="#accounts">Accounts</a>).</td></tr>
+    <tr><td><b>needs_sign_in</b></td><td>Click <b>Sign in with Kongregate</b> and sign in as that account again.</td></tr>
+    <tr><td><b>outdated</b></td><td>The game updated. <a href="https://github.com/Call-Me-Daddy/AutomationThrowdown/releases/latest">Download the newest release</a>.</td></tr>
+    <tr><td>"A background run is in progress"</td><td>A daily run is going on in the background. Wait a minute and try
+      again.</td></tr>
+    <tr><td>An error after ☁</td><td>Open the <b>Accounts</b> tab again a bit later. If it says "sign in again", sign in
+      as that account.</td></tr>
+    <tr><td>"Cloud runs aren't available"</td><td>Update to the newest release.</td></tr>
+    <tr><td>Settings look wrong, or the daily time isn't 1 PM</td><td>A time you picked yourself is kept. Use <b>Reset
+      this account to defaults…</b> on the Automate tab.</td></tr>
+  </table></div>
+</section>
+
+<section id="privacy">
+  <h2>Your data</h2>
+  <ul>
+    <li><b>On your PC:</b> accounts, settings and the log are in <code>%APPDATA%\AutomationThrowdown</code>. The file
+    <code>accounts.json</code> holds your game keys, so don't share it.</li>
+    <li><b>Your password</b> goes only to kongregate.com when you sign in, and is never saved.</li>
+    <li><b>On the server:</b> only for cloud accounts, and only what's listed under <a href="#cloud">Cloud runs</a>.</li>
+  </ul>
+</section>
+</main>
+</div>
+<footer><a href="https://github.com/Call-Me-Daddy/AutomationThrowdown/blob/main/CHANGELOG.md">What's new</a></footer>
+</body>
+</html>
