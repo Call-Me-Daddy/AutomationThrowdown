@@ -2,6 +2,12 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.19 (2026-12-13)
+
+**Finished research is always collected**
+- Finished combo research tubes are now opened even when there is no new combo left to research.
+  Before, they stayed full until the next daily run.
+
 ## 1.1.18 (2026-12-13)
 
 **Research and mastery tubes on the Mastery tab**
