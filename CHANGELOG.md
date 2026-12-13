@@ -2,6 +2,14 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.13 (2026-12-13)
+
+**The whole deck fits on screen**
+- On the desktop app's **Decks** tab, the card pictures now resize so you see the whole deck
+  without scrolling. Decks with many different cards get smaller pictures; click any card to see
+  it full size on the right.
+- Power cards are now in a column beside the grid.
+
 ## 1.1.12 (2026-12-13)
 
 **Decks tab keeps its grid, now with card pictures**
