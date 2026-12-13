@@ -2,6 +2,16 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.12 (2026-12-13)
+
+**Decks tab keeps its grid, now with card pictures**
+- The desktop app's **Decks** tab is a grid again: characters down the side, items across the
+  top, and each square shows the combo the two make. Every card is now a picture instead of text.
+- Duplicate characters or items at the same level share one row or column, marked ×2, ×3 and
+  so on.
+- The character and item pictures stay in view while you scroll the grid.
+- Power cards are shown under the grid. Click any card to see it full size on the right.
+
 ## 1.1.11 (2026-12-13)
 
 **Decks tab shows your cards**
