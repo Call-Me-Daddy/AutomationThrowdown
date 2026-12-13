@@ -2,6 +2,17 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.14 (2026-12-13)
+
+**Decks tab: one compact grid and suggested swaps**
+- The **Decks** grid is smaller and the same size for every deck, so a deck with 10 different
+  characters and 10 different items fits at a glance. Power cards are now part of the same grid,
+  in the columns on the right. The empty dark box under the grid is gone.
+- New **Stronger cards you own** list: it suggests cards from your collection to swap into the
+  deck, with how much they would raise your combos' attack and health on average. Sort by most
+  attack, most health, or both up. Pick one to see the card; the card it replaces is outlined in
+  the grid. Make the swap with **Edit cards…**.
+
 ## 1.1.13 (2026-12-13)
 
 **The whole deck fits on screen**
