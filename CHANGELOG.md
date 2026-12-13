@@ -2,6 +2,13 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.17 (2026-12-13)
+
+**Decks grid ordered by rarity**
+- On the **Decks** tab, characters now run top to bottom and items left to right from mythic down
+  to legendary, epic, rare and common. Power cards follow the same order. Cards of the same rarity
+  are in name order, highest level first.
+
 ## 1.1.16 (2026-12-13)
 
 **Card pictures match the game**
