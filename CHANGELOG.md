@@ -2,6 +2,14 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.16 (2026-12-13)
+
+**Card pictures match the game**
+- Card frames now show the card's rarity, as in the game: common grey, rare green, epic light
+  blue, legendary purple, mythic gold. Before, the colour followed the show, so a legendary card
+  could look green. Combo cards take the lower rarity of the two cards that make them.
+- The gauge under a card's level number now fills with one white segment per level.
+
 ## 1.1.15 (2026-12-13)
 
 **Deck fixes and better swap suggestions**
