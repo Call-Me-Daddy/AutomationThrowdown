@@ -2,6 +2,19 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.15 (2026-12-13)
+
+**Deck fixes and better swap suggestions**
+- When you save a deck, the **Decks** grid now shows its new cards right away. Before, cards you
+  added didn't appear until the app reloaded.
+- The deck editor (**Edit cards…**) can now show only characters, only items, or only power cards.
+- **Stronger cards you own** now also suggests combos (a character and an item you own that make a
+  combo together, in place of the deck's weakest pair) and power cards. Pick which kind you want to
+  see, and tick **Only what the battleground effect boosts** to see only cards the current effect
+  boosts.
+- Picking a suggestion shows the grid as the deck would look with it; new cards have a yellow edge.
+  Press **Apply to deck** to save it, or **Back to my deck** to return.
+
 ## 1.1.14 (2026-12-13)
 
 **Decks tab: one compact grid and suggested swaps**
