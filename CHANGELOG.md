@@ -2,6 +2,21 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.8 (2026-12-13)
+
+**Phone and desktop share their settings**
+- For accounts that run in the cloud, a change you make on the desktop now shows up in the phone
+  app, and a change on the phone shows up on the desktop. The phone picks it up when you open it
+  or tap **Refresh**. The desktop picks it up when it opens or when you go to the **Accounts** or
+  **Actions** tab.
+- Opening the phone app no longer undoes changes you made on the desktop.
+- Adding an account on a new phone that you already put in the cloud from the desktop now keeps
+  its settings, including the daily time, decks and missions. Before, it started again from the
+  defaults.
+- If you change the same account on both, the most recent change wins.
+- **Update both the desktop app and the phone app** to 1.1.8 for this. An older version can still
+  overwrite your settings when it opens.
+
 ## 1.1.7 (2026-12-13)
 
 **Ad boost keeps going in the cloud**
