@@ -2,6 +2,13 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.9 (2026-12-13)
+
+**See which cards make a mastery combo**
+- On the desktop app's **Mastery** tab, click a pack's card to see every character and item pair
+  that makes that combo. The list shows which of those cards you own, with the pairs you can make
+  now at the top. Pick a pair to see both cards.
+
 ## 1.1.8 (2026-12-13)
 
 **Phone and desktop share their settings**
