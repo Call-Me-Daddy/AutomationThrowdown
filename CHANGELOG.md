@@ -2,6 +2,15 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.7 (2026-12-13)
+
+**Ad boost keeps going in the cloud**
+- Accounts that run in the cloud now re-watch the ad boost each time it ends, all day, the way the
+  desktop app does on your PC. Before, the cloud only watched the boost ads once, in the daily
+  run.
+- This is a cloud change and it's already live: you don't need to update for it. The new
+  downloads only carry the new version number.
+
 ## 1.1.6 (2026-12-13)
 
 **Phone app: new look**
