@@ -2,6 +2,12 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.18 (2026-12-13)
+
+**Research and mastery tubes on the Mastery tab**
+- The **Mastery** tab now shows each combo research tube and the combo mastery tube: empty, in use
+  (with the cards or combo inside and a countdown to when it finishes) or ready to open.
+
 ## 1.1.17 (2026-12-13)
 
 **Decks grid ordered by rarity**
