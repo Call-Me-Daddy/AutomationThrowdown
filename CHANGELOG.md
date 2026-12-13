@@ -2,6 +2,15 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.10 (2026-12-13)
+
+**Mastery list fixes**
+- On the **Mastery** tab, the two cards under the list now always match the pair you picked. In
+  1.1.9 they could still show a pair from the pack you looked at before.
+- Cards you own are now shown in yellow and the rest in grey, so the full card names fit.
+- When a card comes in more than one version, the list shows its rarity, for example
+  "Quagmire (Legendary)", so rows that looked the same can be told apart.
+
 ## 1.1.9 (2026-12-13)
 
 **See which cards make a mastery combo**
