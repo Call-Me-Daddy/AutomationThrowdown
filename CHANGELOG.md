@@ -2,6 +2,17 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.6 (2026-12-13)
+
+**Phone app: new look**
+- The phone app now matches the desktop app: purple screens, orange switches and buttons, and the
+  same icon on your home screen.
+- **Your accounts are listed first** on the Accounts tab, and the tab shows how many you have,
+  for example **Accounts (2)**. Adding an account is below the list.
+- The tab bar at the bottom is smaller and has its own icons.
+- Download **`AutomationThrowdown-1.1.6.apk`** from this release and install it over the old one.
+  Your accounts and settings stay.
+
 ## 1.1.5 (2026-12-12)
 
 **New: Recycle cards** (Automate tab, off until you tick it)
