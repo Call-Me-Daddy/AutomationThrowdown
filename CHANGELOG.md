@@ -2,6 +2,17 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.11 (2026-12-13)
+
+**Decks tab shows your cards**
+- The desktop app's **Decks** tab now shows the deck as card pictures instead of a table:
+  characters, items, power cards, and every combo the deck makes.
+- Identical cards at the same level are stacked into one picture with a count, for example ×3.
+- Combos you have mastery for have a gold star, and cards changed by the battleground effect
+  have an orange edge.
+- Click any card to see it full size on the right, with its stats. For a combo, you also see
+  the cards in the deck that make it.
+
 ## 1.1.10 (2026-12-13)
 
 **Mastery list fixes**
