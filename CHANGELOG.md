@@ -2,6 +2,24 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.23 (2026-12-14)
+
+**Best deck for a Melee or Clash, and daily quests done for you**
+- **Each Melee and Clash shows its effect.** On the **Automate** tab, every Melee, Clash and challenge
+  with its own battleground effect now shows that effect under its row, for example "Mom and related
+  combos receive a 300% boost to Health and a 125% boost to Attack and all skills".
+- **One-press best deck.** On the **Decks** tab, pick a deck, pick the Melee or Clash in **Battleground
+  effect** (they're marked "challenge"), and press **★ Best deck**. The app builds the strongest deck
+  your cards make for that effect, keeping the deck's mix of characters, items and power cards and its
+  hero. You see it first, with the new cards edged yellow. **Apply to deck** saves it and also makes it
+  that challenge's deck on the Automate tab.
+- **Complete daily quests** (Automate tab, Daily column, off until you tick it). It does the daily
+  quests a run doesn't do by itself: upgrades the cheapest cards for **Upgrade Cards**, buys Basic Packs
+  for **Buy Packs** (never below your Nixons to keep), plays one Arena battle with a hero from the right
+  show for quests like **King of the Hill Takeover** (and puts your hero back), and watches the ad for
+  **Receive an Ad Boost**. Then it claims your finished quests straight away, so Arena quests pay the
+  same day.
+
 ## 1.1.22 (2026-12-14)
 
 **Collection cards, a third research tube, and safer handling of locked accounts**
