@@ -2,6 +2,22 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.24 (2026-12-14)
+
+**Fuller card pictures, exact combo skills, and inactive guild members at a glance**
+- **Card pictures show more.** Cards now show all their skills (up to six, in two columns; some cards
+  lost their fourth skill before), their trait icons down the right side, and a small tag on skills
+  that only work on one trait or show (for example "FG" for Family Guy cards).
+- **Battleground changes in yellow.** On the **Decks** tab, attack, health and skills that the chosen
+  battleground effect raises or adds are drawn in yellow on the card.
+- **More on the Combos tab.** Picking a combo now shows how many copies of each card you own, the
+  combo's mastery level, and a greyed picture marked "Not researched" if you haven't researched it yet.
+- **Exact combo skill numbers.** Skills for combos made from cards below their top level, and for
+  Mythic combos at level 1, now match the game. Before, they were shown as estimates (marked ≈).
+- **Guild officers: see who's inactive.** The member list on the **Guild** tab has a new **Idle**
+  column showing how many days since each member was last seen, so you can spot who's stopped playing
+  (more active members means a bigger guild gold bonus).
+
 ## 1.1.23 (2026-12-14)
 
 **Best deck for a Melee or Clash, and daily quests done for you**
