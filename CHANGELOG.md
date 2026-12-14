@@ -2,6 +2,13 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.21 (2026-12-14)
+
+**Review decks works for every member**
+- On the **Guild** tab, **Review decks…** did nothing for some members, because the game
+  sends their decks in a different form. Their decks now open.
+- If a member's decks can't be loaded, a message now says so.
+
 ## 1.1.20 (2026-12-14)
 
 **Guild officers can manage members' decks**
