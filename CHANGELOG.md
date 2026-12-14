@@ -2,6 +2,20 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.20 (2026-12-14)
+
+**Guild officers can manage members' decks**
+- New **Guild** tab (desktop and phone). On it, a member can turn on **Let my guild's officers
+  manage this account**. It is off unless you turn it on, and it needs the account to run in the
+  cloud.
+- Officers and leaders see their guild's members and who allowed it. For those members they can
+  set the attack deck, the Siege defence deck and the Rumble defence deck. On the desktop app,
+  **Review decks…** also lets them change the cards in a member's decks, with swap suggestions.
+- Changes happen right away, even when the member's phone or PC is off. The game is asked every
+  time whether the person is still an officer of your guild.
+- Officers never see your game key or password, and they can't spend gems or recycle cards.
+  Everything an officer did shows under **What officers did** on your Guild tab.
+
 ## 1.1.19 (2026-12-13)
 
 **Finished research is always collected**
