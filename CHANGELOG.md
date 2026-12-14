@@ -2,6 +2,28 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.22 (2026-12-14)
+
+**Collection cards, a third research tube, and safer handling of locked accounts**
+- **Collection cards are claimed for you.** The action is now called **Claim collection cards and
+  milestones**. It claims every card the game marks as ready in your collections (500 gold for a
+  common, 2,500 for a rare, epic stones for higher rarities), then any milestones they reach. You
+  keep the cards.
+- **Ad crates and the mystery box ad now open through the day.** Before, they only opened at the
+  daily run, so crates won later waited until the next day.
+- **Finished research is collected sooner.** Research started outside the cloud used to wait for the
+  next daily run. Now any run during the day opens finished tubes and starts new research.
+- **New Experimental tab (desktop).** Everything on it is off until you tick it, and it may stop
+  working if the game changes:
+  - A **third research tube**, opened without watching its ad, plus its 3 daily speed-ups.
+  - **Siege and Rumble defence decks** for your own account.
+  - **The game's suggested deck**: see the deck the game would build for you and put it into one of
+    your decks.
+- **Locked accounts are left alone.** When the game answers "Please try that again in a moment"
+  twice, it has locked the account for 24 hours, and every new try restarts that time. The app now
+  stops right there and doesn't touch that account until the lock ends. The **Accounts** tab shows
+  it as **locked until** a day and time.
+
 ## 1.1.21 (2026-12-14)
 
 **Review decks works for every member**
