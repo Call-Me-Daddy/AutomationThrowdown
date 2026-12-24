@@ -2,6 +2,22 @@
 
 Newest first. The version you have is shown in the app's title bar.
 
+## 1.1.25 (2026-12-24)
+
+**The last app release: Automation Throwdown now lives at GRUNTWERKS**
+- **Use the website from now on.** Everything this app does, and more, is at
+  **[gruntwerks.4drunkfriends.com](https://gruntwerks.4drunkfriends.com)**. It works in any browser, on a phone or a
+  computer, with nothing to install. This app gets no more updates after this one.
+- **Move to GRUNTWERKS.** Pick an account on the **Accounts** tab (phone: the accounts list) and press **Move to
+  GRUNTWERKS**. Your browser opens the site; sign in there and press **Add it to my accounts**. You don't type your
+  game key again. The link works once, for 10 minutes.
+- **Cloud only from here.** An account that runs in the cloud can't be switched back to "On this PC only". Accounts
+  that already run only on your PC keep working; to move one, choose **Run location… ▸ In the cloud** first.
+- **Also in this release** (already running in the cloud since 1.1.24): the **Commands** tab and phone **Commands**
+  screen, **Run in cloud now**, the Free Pack claimed every time it refills (every 12 hours), Adventure played as
+  your energy refills through the day, separate run times for Challenges, Melee, Swole and Rumble, Rumble and Siege
+  auto-play, and officers filling empty decks for guildmates who allow it.
+
 ## 1.1.24 (2026-12-14)
 
 **Fuller card pictures, exact combo skills, and inactive guild members at a glance**

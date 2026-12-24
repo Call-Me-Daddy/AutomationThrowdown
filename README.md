@@ -1,5 +1,7 @@
 # Automation Throwdown
 
+> **Automation Throwdown now lives at [GRUNTWERKS](https://gruntwerks.4drunkfriends.com)**, a website that works on any phone or computer with nothing to install. The apps below get no more updates after 1.1.25: open one and press **Move to GRUNTWERKS** on an account to take it to the site.
+
 Automation Throwdown does your daily Animation Throwdown tasks for you, for one account or several.
 You don't need to open the game. It can also show your resources, mail, mastery packs, decks and
 every card combo.
