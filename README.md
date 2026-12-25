@@ -6,8 +6,6 @@ Automation Throwdown does your daily Animation Throwdown tasks for you, for one 
 You don't need to open the game. It can also show your resources, mail, mastery packs, decks and
 every card combo.
 
-> **ECMC brackets:** [how they work, and why "stacking" them is unfair](ECMC.md). We don't stack brackets.
-
 > ⚠️ **Use at your own risk.** Automating the game is against Kongregate's and Synapse's terms of
 > service. Accounts can be flagged or banned.
 
